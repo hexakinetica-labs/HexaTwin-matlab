@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="HexaArm_Mini_Hybrid_light.SLDASM7">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="3.67297996063428 0.462946683241136 0.0759370452580226"
+        rpy="0 0 0" />
+      <mass
+        value="1.35472758283629" />
+      <inertia
+        ixx="0.00488285744367465"
+        ixy="3.80160489941284E-06"
+        ixz="6.57521517126454E-07"
+        iyy="0.00492553619037822"
+        iyz="6.30493597451934E-05"
+        izz="0.00400140643311804" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="link_1">
+    <inertial>
+      <origin
+        xyz="0.000147023904344623 0.0415435756862447 0.00533382195419829"
+        rpy="0 0 0" />
+      <mass
+        value="0.830148530234372" />
+      <inertia
+        ixx="0.00181472948988031"
+        ixy="2.61188494214356E-06"
+        ixz="-8.72577660246038E-08"
+        iyy="0.00197943607647728"
+        iyz="-0.000279616507311095"
+        izz="0.00157820762275471" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/link_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/link_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+  name="joint_1"
+  type="continuous">
+  <origin
+    xyz="3.67302450703328 -0.1655 0.461936435391485"
+    rpy="3.14159265358979 -1.5707963267949 0" />
+  <parent
+    link="base_link" />
+  <child
+    link="link_1" />
+  <axis
+    xyz="0 -1 0" />
+</joint>
+  <link
+    name="link_2">
+    <inertial>
+      <origin
+        xyz="0.113655736363321 0.0901774865315493 -0.0806633024984533"
+        rpy="0 0 0" />
+      <mass
+        value="1.32712224876346" />
+      <inertia
+        ixx="0.00262115143866269"
+        ixy="-0.00047934349881676"
+        ixz="-0.000265233516409701"
+        iyy="0.00204830198785732"
+        iyz="-0.000355250542050572"
+        izz="0.00283208386427822" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/link_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/link_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_2"
+    type="continuous">
+    <origin
+      xyz="0 0.0574999999999976 0"
+      rpy="-3.0622336703442 -0.418016054335745 2.48473374063174" />
+    <parent
+      link="link_1" />
+    <child
+      link="link_2" />
+    <axis
+      xyz="0.405948132923182 -0.0724497644858601 -0.911019837875184" />
+  </joint>
+  <link
+    name="link_3">
+    <inertial>
+      <origin
+        xyz="2.94980780757292E-06 0.0324971983350957 -0.0174667329212815"
+        rpy="0 0 0" />
+      <mass
+        value="0.350539007071321" />
+      <inertia
+        ixx="0.000385631751131542"
+        ixy="2.62633140889269E-07"
+        ixz="4.98082906796109E-07"
+        iyy="0.000422838952799301"
+        iyz="-8.47388116765658E-05"
+        izz="0.000317243325416059" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/link_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/link_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_3"
+    type="continuous">
+    <origin
+      xyz="0.14927959930005 0.216427049275217 0.0493070337258352"
+      rpy="-1.18607230463841 0.185385416517189 -2.17460692078845" />
+    <parent
+      link="link_2" />
+    <child
+      link="link_3" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="link_4">
+    <inertial>
+      <origin
+        xyz="-1.9990370383971E-05 0.141817068433692 0.0035321631697256"
+        rpy="0 0 0" />
+      <mass
+        value="0.445491274872904" />
+      <inertia
+        ixx="0.000558932811374203"
+        ixy="-2.59357139721243E-07"
+        ixz="-3.03173285288332E-07"
+        iyy="0.000269329195282609"
+        iyz="-3.79283167249883E-05"
+        izz="0.00058711849175109" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/link_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/link_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_4"
+    type="continuous">
+    <origin
+      xyz="0 0.0152000000000054 -0.0638252040955928"
+      rpy="-1.5707963267949 0 0" />
+    <parent
+      link="link_3" />
+    <child
+      link="link_4" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="link_5">
+    <inertial>
+      <origin
+        xyz="-0.0174661805312213 -0.043354251957053 -0.00011521361261968"
+        rpy="0 0 0" />
+      <mass
+        value="0.14749234808326" />
+      <inertia
+        ixx="0.00011740354564885"
+        ixy="3.43835662018351E-05"
+        ixz="2.67337263743565E-07"
+        iyy="0.000103063780793135"
+        iyz="-1.75067238791902E-07"
+        izz="0.000132238112832667" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/link_5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/link_5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_5"
+    type="continuous">
+    <origin
+      xyz="0 0.217 0"
+      rpy="3.14159265358979 1.5707963267949 0" />
+    <parent
+      link="link_4" />
+    <child
+      link="link_5" />
+    <axis
+      xyz="-1 0 0" />
+  </joint>
+  <link
+    name="link_6">
+    <inertial>
+      <origin
+        xyz="0.000118616623243639 -0.000116520547741139 -0.01838216262545"
+        rpy="0 0 0" />
+      <mass
+        value="0.0635564130563018" />
+      <inertia
+        ixx="2.15108395533855E-05"
+        ixy="-1.98946598042288E-08"
+        ixz="2.3515143964289E-08"
+        iyy="2.14909562448369E-05"
+        iyz="-3.40500205339635E-08"
+        izz="3.75545506455251E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/link_6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.43921568627451 0.43921568627451 0.43921568627451 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://HexaArm_Mini_Hybrid_light.SLDASM7/meshes/link_6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="flange"
+    type="continuous">
+    <origin
+      xyz="0.00200000000000156 -0.0710000000000003 0"
+      rpy="-1.57079772606984 1.19776823299018 0" />
+    <parent
+      link="link_5" />
+    <child
+      link="link_6" />
+    <axis
+      xyz="0 0 -0.99999999999987" />
+  </joint>
+</robot>

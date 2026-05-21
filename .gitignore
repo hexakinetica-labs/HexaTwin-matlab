@@ -1,0 +1,23 @@
+# MATLAB / Simulink generated artifacts
+slprj/
+codegen/
+cache/
+*.slxc
+*.autosave
+*.asv
+*.m~
+*.tmp
+*.log
+simulink_cache.xml
+
+# MATLAB compiled / generated binaries
+*.mexw64
+*.mexa64
+*.mexmaci64
+
+# Editor / OS artifacts
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+desktop.ini

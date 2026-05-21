@@ -1,0 +1,5 @@
+run('Load_main_bus')
+run('Load_sub_bus')
+run('ServoConfiguration.m')
+run('ArmConfiguration.m')
+run('CadConfig.m')
