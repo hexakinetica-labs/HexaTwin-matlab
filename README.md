@@ -1,18 +1,12 @@
-# HexaTwin: HexaArm Dynamic Load Digital Twin
-![RDT-HMI](image.png)
-## Soon
-
-
-[![Simulation](https://img.shields.io/badge/simulation-MATLAB%20%2B%20Simulink-orange)](#getting-started)
-[![Focus](https://img.shields.io/badge/focus-dynamic%20load%20optimization-blue)](#main-goal)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-red.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Domain](https://img.shields.io/badge/domain-HexaArm-green.svg)](#simulation-workspace-structure)
+<p align="center">
+  <img src="docs/banner.jpg" width="100%" alt="HexaLabs: HexaTwin, loads of the arm in Simulink">
+</p>
 
 **A MATLAB/Simulink digital twin for HexaArm, built to evaluate and optimize dynamic loads across different trajectories, payload cases, and robotic arm configurations.**
 
 HexaTwin is a simulation workspace for studying how trajectory shape, joint motion, robot configuration, and servo behavior affect the mechanical and dynamic loading of a 6-axis robotic arm. The repository combines Simulink models, MATLAB helper functions, trajectory utilities, and CAD geometry into one engineering-focused environment for analysis and optimization.
 
-> **⚠️ ENGINEERING NOTE:** This repository is intended for simulation, analysis, and development work. Results from the digital twin should be validated before being used for real hardware decisions, safety-critical operation, or production deployment.
+> **ENGINEERING NOTE:** This repository is intended for simulation, analysis, and development work. Results from the digital twin should be validated before being used for real hardware decisions, safety-critical operation, or production deployment.
 
 ---
 
@@ -52,7 +46,7 @@ The repository is organized around a MATLAB/Simulink simulation workflow, suppor
 
 ---
 
-### 📦 Module Breakdown
+### Module Breakdown
 
 The main working content is divided into two primary scopes: **MATLAB/Simulink models** and **CAD geometry assets**.
 
@@ -118,7 +112,7 @@ Generated artifacts such as `slprj/`, Simulink cache files, autosaves, and tempo
 
 ---
 
-### ⚠️ Disclaimer
+### Disclaimer
 
 This repository is an **engineering simulation workspace**. While it is intended to support realistic trajectory and load analysis for a robotic arm, simulation results must be independently validated before use in physical systems, design sign-off, or safety-related decisions.
 
